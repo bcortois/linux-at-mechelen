@@ -101,7 +101,7 @@ export default function Events() {
           <li>📍 Locatie: Goswin de Stassartstraat 88, 2800 Mechelen</li>
         </ul>
       </div>
-      <div className="prose dark:prose-invert max-w-none pt-4">
+      <div className="prose dark:prose-invert max-w-none pt-4" hidden>
         <h1 className="text-lg leading-9 font-extrabold tracking-tight text-gray-900 dark:text-gray-100">
           Kennismakingsessie @ Avansa Mechelen
         </h1>
@@ -111,13 +111,63 @@ export default function Events() {
           <li>📍 Locatie: Adegemstraat 79/81, 2800 Mechelen</li>
         </ul>
       </div>
-      <div className="prose dark:prose-invert max-w-none pt-4">
+      <div className="prose dark:prose-invert max-w-none pt-4" hidden>
         <h1 className="text-lg leading-9 font-extrabold tracking-tight text-gray-900 dark:text-gray-100">
           Kennismakingsessie @ Avansa Mechelen
         </h1>
         <ul>
           <li>📅 Data: Woensdag 2 december</li>
           <li>🕑 Tijdstip: Van 14:00 tot 17:00 </li>
+          <li>📍 Locatie: Adegemstraat 79/81, 2800 Mechelen</li>
+        </ul>
+      </div>
+      <div className="prose dark:prose-invert max-w-none pt-4">
+        <h1 className="text-lg leading-9 font-extrabold tracking-tight text-gray-900 dark:text-gray-100">
+          Kennismakingsessie @ Avansa Mechelen
+        </h1>
+        <ul>
+          <li>📅 Data: Woensdag 20 januari 2027</li>
+          <li>🕑 Tijdstip: Van 14:00 tot 16:00 </li>
+          <li>📍 Locatie: Adegemstraat 79/81, 2800 Mechelen</li>
+        </ul>
+      </div>
+      <div className="prose dark:prose-invert max-w-none pt-4">
+        <h1 className="text-lg leading-9 font-extrabold tracking-tight text-gray-900 dark:text-gray-100">
+          Kennismakingsessie @ Bibliotheek Mechelen
+        </h1>
+        <ul>
+          <li>📅 Data: Zaterdag 6 maart 2027</li>
+          <li>🕑 Tijdstip: Van 14:00 tot 16:30 </li>
+          <li>📍 Locatie: Goswin de Stassartstraat 88, 2800 Mechelen</li>
+        </ul>
+      </div>
+      <div className="prose dark:prose-invert max-w-none pt-4">
+        <h1 className="text-lg leading-9 font-extrabold tracking-tight text-gray-900 dark:text-gray-100">
+          Kennismakingsessie @ Avansa Mechelen
+        </h1>
+        <ul>
+          <li>📅 Data: Dinsdag 13 april 2027</li>
+          <li>🕑 Tijdstip: Van 19:00 tot 21:00 </li>
+          <li>📍 Locatie: Adegemstraat 79/81, 2800 Mechelen</li>
+        </ul>
+      </div>
+      <div className="prose dark:prose-invert max-w-none pt-4">
+        <h1 className="text-lg leading-9 font-extrabold tracking-tight text-gray-900 dark:text-gray-100">
+          Kennismakingsessie @ Bibliotheek Mechelen
+        </h1>
+        <ul>
+          <li>📅 Data: Zaterdag 22 mei 2027</li>
+          <li>🕑 Tijdstip: Van 10:00 tot 12:30 </li>
+          <li>📍 Locatie: Goswin de Stassartstraat 88, 2800 Mechelen</li>
+        </ul>
+      </div>
+      <div className="prose dark:prose-invert max-w-none pt-4">
+        <h1 className="text-lg leading-9 font-extrabold tracking-tight text-gray-900 dark:text-gray-100">
+          Kennismakingsessie @ Avansa Mechelen
+        </h1>
+        <ul>
+          <li>📅 Data: Donderdag 10 juni 2027</li>
+          <li>🕑 Tijdstip: Van 19:00 tot 21:00 </li>
           <li>📍 Locatie: Adegemstraat 79/81, 2800 Mechelen</li>
         </ul>
       </div>
@@ -190,7 +240,7 @@ export default function Events() {
           <li>Reservatie: Mail naar <a href="mailto:info@linux-at-mechelen.be">info@linux-at-mechelen.be</a></li>
         </ul>
       </div>
-      <div className="prose dark:prose-invert max-w-none pt-4">
+      <div className="prose dark:prose-invert max-w-none pt-4" hidden>
         <h1 className="text-lg leading-9 font-extrabold tracking-tight text-gray-900 dark:text-gray-100">
           Installatiesessie @ De Potterij
         </h1>
@@ -201,13 +251,24 @@ export default function Events() {
           <li>Reservatie: Mail naar <a href="mailto:info@linux-at-mechelen.be">info@linux-at-mechelen.be</a></li>
         </ul>
       </div>
-      <div className="prose dark:prose-invert max-w-none pt-4">
+      <div className="prose dark:prose-invert max-w-none pt-4" hidden>
         <h1 className="text-lg leading-9 font-extrabold tracking-tight text-gray-900 dark:text-gray-100">
           Installatiesessie @ De Potterij
         </h1>
         <ul>
           <li>📅 Data: Zaterdag 12 december</li>
           <li>🕑 Tijdstip: Op reservatie in de voormiddag</li>
+          <li>📍 Locatie: Potterijstraat 5, 2800 Mechelen</li>
+          <li>Reservatie: Mail naar <a href="mailto:info@linux-at-mechelen.be">info@linux-at-mechelen.be</a></li>
+        </ul>
+      </div>
+      <div className="prose dark:prose-invert max-w-none pt-4" hidden>
+        <h1 className="text-lg leading-9 font-extrabold tracking-tight text-gray-900 dark:text-gray-100">
+          Installatiesessie @ De Potterij
+        </h1>
+        <ul>
+          <li>📅 Data: Voorjaar 2027</li>
+          <li>🕑 Tijdstip: Het exacte tijdstip zal binnenkort hier gepubliceerd worden.</li>
           <li>📍 Locatie: Potterijstraat 5, 2800 Mechelen</li>
           <li>Reservatie: Mail naar <a href="mailto:info@linux-at-mechelen.be">info@linux-at-mechelen.be</a></li>
         </ul>
