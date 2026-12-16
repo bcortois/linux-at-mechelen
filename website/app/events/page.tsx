@@ -126,7 +126,7 @@ export default function Events() {
           Kennismakingsessie @ Avansa Mechelen
         </h1>
         <ul>
-          <li>📅 Data: Woensdag 20 januari 2027</li>
+          <li>📅 Data: Woensdag 20 januari</li>
           <li>🕑 Tijdstip: Van 14:00 tot 16:00 </li>
           <li>📍 Locatie: Adegemstraat 79/81, 2800 Mechelen</li>
         </ul>
@@ -136,7 +136,7 @@ export default function Events() {
           Kennismakingsessie @ Bibliotheek Mechelen
         </h1>
         <ul>
-          <li>📅 Data: Zaterdag 6 maart 2027</li>
+          <li>📅 Data: Zaterdag 6 maart</li>
           <li>🕑 Tijdstip: Van 14:00 tot 16:30 </li>
           <li>📍 Locatie: Goswin de Stassartstraat 88, 2800 Mechelen</li>
         </ul>
@@ -146,7 +146,7 @@ export default function Events() {
           Kennismakingsessie @ Avansa Mechelen
         </h1>
         <ul>
-          <li>📅 Data: Dinsdag 13 april 2027</li>
+          <li>📅 Data: Dinsdag 13 april</li>
           <li>🕑 Tijdstip: Van 19:00 tot 21:00 </li>
           <li>📍 Locatie: Adegemstraat 79/81, 2800 Mechelen</li>
         </ul>
@@ -156,7 +156,7 @@ export default function Events() {
           Kennismakingsessie @ Bibliotheek Mechelen
         </h1>
         <ul>
-          <li>📅 Data: Zaterdag 22 mei 2027</li>
+          <li>📅 Data: Zaterdag 22 mei</li>
           <li>🕑 Tijdstip: Van 10:00 tot 12:30 </li>
           <li>📍 Locatie: Goswin de Stassartstraat 88, 2800 Mechelen</li>
         </ul>
@@ -166,7 +166,7 @@ export default function Events() {
           Kennismakingsessie @ Avansa Mechelen
         </h1>
         <ul>
-          <li>📅 Data: Donderdag 10 juni 2027</li>
+          <li>📅 Data: Donderdag 10 juni</li>
           <li>🕑 Tijdstip: Van 19:00 tot 21:00 </li>
           <li>📍 Locatie: Adegemstraat 79/81, 2800 Mechelen</li>
         </ul>
